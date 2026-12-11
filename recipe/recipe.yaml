@@ -1,0 +1,52 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/prefix-dev/recipe-format/main/schema.json
+schema_version: 1
+
+context:
+  version: "0.10.1"
+
+package:
+  name: cssselect2
+  version: ${{ version }}
+
+source:
+  url: https://files.pythonhosted.org/packages/source/c/cssselect2/cssselect2-${{ version }}.tar.gz
+  sha256: 83b0d820ef589dabaf693289b647c2f5b410f76d285f56deba911ffa75a7b9d1
+
+build:
+  number: 1
+  noarch: python
+  script: ${{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
+
+requirements:
+  host:
+    - python ${{ python_min }}.*
+    - pip
+    - flit-core >=3.2,<4
+  run:
+    - python >=${{ python_min }}
+    - tinycss2
+    - webencodings
+
+tests:
+  - python:
+      imports:
+        - cssselect2
+      pip_check: true
+      python_version:
+        - ${{ python_min }}.*
+        - "*"
+
+about:
+  homepage: https://doc.courtbouillon.org/cssselect2/
+  license: BSD-3-Clause
+  license_file: LICENSE
+  summary: CSS selectors for Python ElementTree
+  description: |
+    CSS selectors for Python ElementTree
+  repository: https://github.com/Kozea/cssselect2/
+  documentation: https://doc.courtbouillon.org/cssselect2/
+
+extra:
+  recipe-maintainers:
+    - johanneskoester
+    - rxm7706

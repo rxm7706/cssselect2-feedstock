@@ -42,7 +42,7 @@ about:
   license_file: LICENSE
   summary: CSS selectors for Python ElementTree
   description: |
-    CSS selectors for Python ElementTree
+    cssselect2 is a straightforward implementation of CSS3 Selectors for markup documents.
   repository: https://github.com/Kozea/cssselect2/
   documentation: https://doc.courtbouillon.org/cssselect2/
 

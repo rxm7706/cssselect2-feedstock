@@ -13,7 +13,7 @@ Development: https://github.com/Kozea/cssselect2/
 
 Documentation: https://doc.courtbouillon.org/cssselect2/
 
-CSS selectors for Python ElementTree
+cssselect2 is a straightforward implementation of CSS3 Selectors for markup documents.
 
 Current build status
 ====================
